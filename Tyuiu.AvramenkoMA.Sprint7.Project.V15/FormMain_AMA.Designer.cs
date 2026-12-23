@@ -203,13 +203,13 @@ namespace Tyuiu.AvramenkoMA.Sprint7.Project.V15
             toolStripMain_AMA.Name = "toolStripMain_AMA";
             toolStripMain_AMA.Padding = new Padding(4, 2, 4, 2);
 
-            toolButtonOpen_AMA.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            toolButtonOpen_AMA.DisplayStyle = ToolStripItemDisplayStyle.ImageAndText;
             toolButtonOpen_AMA.Name = "toolButtonOpen_AMA";
             toolButtonOpen_AMA.Text = "Открыть CSV";
             toolButtonOpen_AMA.ToolTipText = "Загрузить таблицу договоров из CSV-файла";
             toolButtonOpen_AMA.Click += menuOpen_AMA_Click;
 
-            toolButtonSave_AMA.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            toolButtonSave_AMA.DisplayStyle = ToolStripItemDisplayStyle.ImageAndText;
             toolButtonSave_AMA.Name = "toolButtonSave_AMA";
             toolButtonSave_AMA.Text = "Сохранить CSV";
             toolButtonSave_AMA.ToolTipText = "Сохранить все договоры в CSV-файл";
@@ -217,19 +217,19 @@ namespace Tyuiu.AvramenkoMA.Sprint7.Project.V15
 
             toolSep1_AMA.Name = "toolSep1_AMA";
 
-            toolButtonAdd_AMA.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            toolButtonAdd_AMA.DisplayStyle = ToolStripItemDisplayStyle.ImageAndText;
             toolButtonAdd_AMA.Name = "toolButtonAdd_AMA";
             toolButtonAdd_AMA.Text = "Добавить";
             toolButtonAdd_AMA.ToolTipText = "Добавить новый договор";
             toolButtonAdd_AMA.Click += menuAdd_AMA_Click;
 
-            toolButtonEdit_AMA.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            toolButtonEdit_AMA.DisplayStyle = ToolStripItemDisplayStyle.ImageAndText;
             toolButtonEdit_AMA.Name = "toolButtonEdit_AMA";
             toolButtonEdit_AMA.Text = "Изменить";
             toolButtonEdit_AMA.ToolTipText = "Редактировать выбранный договор";
             toolButtonEdit_AMA.Click += menuEdit_AMA_Click;
 
-            toolButtonDelete_AMA.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            toolButtonDelete_AMA.DisplayStyle = ToolStripItemDisplayStyle.ImageAndText;
             toolButtonDelete_AMA.Name = "toolButtonDelete_AMA";
             toolButtonDelete_AMA.Text = "Удалить";
             toolButtonDelete_AMA.ToolTipText = "Удалить выбранный договор";
@@ -237,19 +237,19 @@ namespace Tyuiu.AvramenkoMA.Sprint7.Project.V15
 
             toolSep2_AMA.Name = "toolSep2_AMA";
 
-            toolButtonChart_AMA.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            toolButtonChart_AMA.DisplayStyle = ToolStripItemDisplayStyle.ImageAndText;
             toolButtonChart_AMA.Name = "toolButtonChart_AMA";
             toolButtonChart_AMA.Text = "График";
             toolButtonChart_AMA.ToolTipText = "Построить гистограмму сумм по видам договоров";
             toolButtonChart_AMA.Click += menuChart_AMA_Click;
 
-            toolButtonGuide_AMA.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            toolButtonGuide_AMA.DisplayStyle = ToolStripItemDisplayStyle.ImageAndText;
             toolButtonGuide_AMA.Name = "toolButtonGuide_AMA";
             toolButtonGuide_AMA.Text = "Руководство";
             toolButtonGuide_AMA.ToolTipText = "Открыть краткое руководство пользователя";
             toolButtonGuide_AMA.Click += menuGuide_AMA_Click;
 
-            toolButtonAbout_AMA.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            toolButtonAbout_AMA.DisplayStyle = ToolStripItemDisplayStyle.ImageAndText;
             toolButtonAbout_AMA.Name = "toolButtonAbout_AMA";
             toolButtonAbout_AMA.Text = "О программе";
             toolButtonAbout_AMA.ToolTipText = "Справочная информация о программе";

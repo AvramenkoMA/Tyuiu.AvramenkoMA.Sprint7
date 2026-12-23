@@ -17,7 +17,65 @@ namespace Tyuiu.AvramenkoMA.Sprint7.Project.V15
             viewTable = sourceTable.Copy();
             comboBoxFilterType_AMA.SelectedIndex = 0;
             comboBoxSort_AMA.SelectedIndex = 0;
+            LoadIcons();
             ApplyView();
+        }
+
+        private Image? LoadIcon(string fileName)
+        {
+            string path = Path.Combine(AppContext.BaseDirectory, "Icons", fileName);
+            if (!File.Exists(path))
+            {
+                return null;
+            }
+            return Image.FromFile(path);
+        }
+
+        private void LoadIcons()
+        {
+            Image? iconOpen = LoadIcon("folder_table.png");
+            Image? iconSave = LoadIcon("disk.png");
+            Image? iconExit = LoadIcon("door_out.png");
+            Image? iconAdd = LoadIcon("add.png");
+            Image? iconEdit = LoadIcon("pencil.png");
+            Image? iconDelete = LoadIcon("delete.png");
+            Image? iconStats = LoadIcon("help.png");
+            Image? iconChart = LoadIcon("chart_bar.png");
+            Image? iconGuide = LoadIcon("page_white_text.png");
+            Image? iconAbout = LoadIcon("information.png");
+            Image? iconSearch = LoadIcon("magnifier.png");
+            Image? iconReset = LoadIcon("arrow_refresh.png");
+
+            // Меню
+            menuOpen_AMA.Image = iconOpen;
+            menuSave_AMA.Image = iconSave;
+            menuExit_AMA.Image = iconExit;
+            menuAdd_AMA.Image = iconAdd;
+            menuEdit_AMA.Image = iconEdit;
+            menuDelete_AMA.Image = iconDelete;
+            menuStats_AMA.Image = iconStats;
+            menuChart_AMA.Image = iconChart;
+            menuGuide_AMA.Image = iconGuide;
+            menuAbout_AMA.Image = iconAbout;
+
+            // Панель инструментов
+            toolButtonOpen_AMA.Image = iconOpen;
+            toolButtonSave_AMA.Image = iconSave;
+            toolButtonAdd_AMA.Image = iconAdd;
+            toolButtonEdit_AMA.Image = iconEdit;
+            toolButtonDelete_AMA.Image = iconDelete;
+            toolButtonChart_AMA.Image = iconChart;
+            toolButtonGuide_AMA.Image = iconGuide;
+            toolButtonAbout_AMA.Image = iconAbout;
+
+            // Кнопки поиска и сброса
+            buttonSearch_AMA.Image = iconSearch;
+            buttonSearch_AMA.ImageAlign = ContentAlignment.MiddleLeft;
+            buttonSearch_AMA.TextImageRelation = TextImageRelation.ImageBeforeText;
+
+            buttonReset_AMA.Image = iconReset;
+            buttonReset_AMA.ImageAlign = ContentAlignment.MiddleLeft;
+            buttonReset_AMA.TextImageRelation = TextImageRelation.ImageBeforeText;
         }
 
         private void ApplyView()

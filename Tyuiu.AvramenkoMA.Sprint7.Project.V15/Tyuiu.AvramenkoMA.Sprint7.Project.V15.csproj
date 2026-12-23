@@ -16,4 +16,10 @@
     <ProjectReference Include="..\Tyuiu.AvramenkoMA.Sprint7.Project.V15.Lib\Tyuiu.AvramenkoMA.Sprint7.Project.V15.Lib.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Update="Icons\*.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>
